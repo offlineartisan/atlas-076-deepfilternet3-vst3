@@ -1,10 +1,16 @@
 # atlas-076-deepfilternet3-vst3
 
-DeepFilterNet3 neural noise suppression VST3
+**Noise print** · Attenuate noise with a spectral gain mask.
+
+![Atlas 076 Noise print CLAP editor with Floor, Strength, Hold and Detail controls](docs/screenshot.png)
+
+[More in Spectrum and repair](https://github.com/offlineartisan/gedk-atlas#spectrum-and-repair) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [Shuichi346/DeepFilterNet3-VST3](https://github.com/Shuichi346/DeepFilterNet3-VST3) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — DeepFilterNet3 neural noise suppression VST3
 
 ## Download (Linux & macOS CLAP)
 
